@@ -251,3 +251,12 @@ module.exports = {
   // add more methods as needed
 };
 ```
+
+# Changelog
+
+## 2.0.0
+
+- Android: replaced discontinued `com.google.android.play:core` with `com.google.android.play:review` (required for apps targeting SDK 34+), AGP 8, `compileSdk`/`targetSdk` 35, `minSdk` 24, namespace set.
+- iOS: podspec depends on `React-Core`, minimum iOS 13.4.
+- TypeScript typings now match the real default export (`InAppReview.RequestInAppReview()` / `InAppReview.isAvailable()`).
+- Dev dependencies updated, ESLint flat config, CI, weekly Dependabot and npm publish workflow.
