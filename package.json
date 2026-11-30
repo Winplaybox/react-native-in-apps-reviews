@@ -24,14 +24,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Winplaybox/react-native-in-apps-reviews.git"
+    "url": "git+https://github.com/winplaybox-npm/react-native-in-apps-reviews.git"
   },
   "author": "Winplaybox <winplaybox@gmail.com>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Winplaybox/react-native-in-apps-reviews/issues"
+    "url": "https://github.com/winplaybox-npm/react-native-in-apps-reviews/issues"
   },
-  "homepage": "https://github.com/Winplaybox/react-native-in-apps-reviews#readme",
+  "homepage": "https://github.com/winplaybox-npm/react-native-in-apps-reviews#readme",
   "devDependencies": {
     "eslint": "^10.16.0",
     "react": "19.3.1",
